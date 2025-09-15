@@ -6,6 +6,8 @@ This repo contains our end‑to‑end **CRISP-DM** workflow on a ride‑sharing 
 
 **PDF Link for Chat**: [ChatGPT-5 EDA PDF](https://drive.google.com/file/d/18zRFvZN5ox1-D7cBDLtVcnHbY_XYMR4V/view?usp=sharing)
 
+**Kaggle Link for Dataset**: [Uber Data Analytics](https://www.kaggle.com/datasets/yashdevladdha/uber-ride-analytics-dashboard/data)
+
 > **Note:** To regenerate all artifacts and plots, place the raw CSV at `data/ncr_ride_bookings.csv` and run `python scripts/compile_repo.py`.
 
 ## Highlights
