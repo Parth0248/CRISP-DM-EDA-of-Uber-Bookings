@@ -1,0 +1,5 @@
+cluster,n,Booking Value__median,Ride Distance__median,value_per_km__median,Avg VTAT__median,Avg CTAT__median,booking_hour__median,booking_dow__median
+2,31496,453.0,33.945,14.874317319961296,8.3,31.1,0.0,5.0
+3,29841,355.0,14.82,25.951293759512936,7.1,20.9,0.0,2.0
+1,29766,362.0,32.38,12.17852960524608,9.4,35.8,0.0,1.0
+0,10897,737.0,5.03,129.64254577157803,7.7,29.6,0.0,4.0
