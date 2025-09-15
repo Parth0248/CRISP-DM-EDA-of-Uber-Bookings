@@ -1,6 +1,6 @@
 # CRISP-DM EDA & Modeling on Uber Bookings (Kaggle)
 
-This repo is a clean, GitHub-ready snapshot of our end‑to‑end **CRISP-DM** workflow on a ride‑sharing bookings dataset (~148k rows). It covers **EDA**, **data cleaning**, **outlier handling**, **clustering**, and **regression** (Ridge vs Gradient Boosting) with a **temporal holdout**.
+This repo contains our end‑to‑end **CRISP-DM** workflow on a ride‑sharing bookings dataset (~148k rows). It covers **EDA**, **data cleaning**, **outlier handling**, **clustering**, and **regression** (Ridge vs Gradient Boosting) with a **temporal holdout**.
 
 **Medium article:** [EDA of Uber Bookings Dataset using ChatGPT-5](https://medium.com/@parthmaradia2002/crisp-dm-exploratory-data-analysis-eda-of-uber-bookings-dataset-with-chatgpt-5-c4f8a553b50e)
 
